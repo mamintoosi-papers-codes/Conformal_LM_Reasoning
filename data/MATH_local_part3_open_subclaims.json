@@ -1,0 +1,830 @@
+{
+    "data": [
+        {
+            "prompt": "What is the smallest real number $x$ in the domain of the function $$g(x) = \\sqrt{(x-3)^2-(x-8)^2}~?$$",
+            "original-output": "Let $g(x) = \\sqrt{(x-3)^2 - (x-8)^2}$.\nFor $g(x)$ to be a real number, we must have $(x-3)^2 - (x-8)^2 \\ge 0$.\nWe have\n\\begin{align*} (x-3)^2 - (x-8)^2 &\\ge 0 \\\\ (x^2 - 6x + 9) - (x^2 - 16x + 64) &\\ge 0 \\\\ x^2 - 6x + 9 - x^2 + 16x - 64 &\\ge 0 \\\\ 10x - 55 &\\ge 0 \\\\ 10x &\\ge 55 \\\\ x &\\ge \\frac{55}{10} \\\\ x &\\ge \\frac{11}{2} \\\\ x &\\ge 5.5 \\end{align*}\nThus, the domain of $g(x)$ is $x \\ge \\frac{11}{2}$.\nThe smallest real number $x$ in the domain of $g(x)$ is $\\frac{11}{2} = 5.5$.\n\nWe can also use the difference of squares to simplify the expression:\n\\begin{align*} (x-3)^2 - (x-8)^2 &= ((x-3) - (x-8))((x-3) + (x-8)) \\\\ &= (x-3-x+8)(x-3+x-8) \\\\ &= (5)(2x-11) \\end{align*}\nWe need $5(2x-11) \\ge 0$, which means $2x-11 \\ge 0$, so $2x \\ge 11$, which means $x \\ge \\frac{11}{2}$.\nThe smallest real number $x$ in the domain of $g(x)$ is $\\frac{11}{2} = 5.5$.\n\nFinal Answer: The final answer is $\\boxed{\\frac{11}{2}}$",
+            "claims": [
+                {
+                    "subclaim": "For $g(x)$ to be a real number, $(x-3)^2 - (x-8)^2 \\ge 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(x-3)^2 = x^2 - 6x + 9$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(x-8)^2 = x^2 - 16x + 64$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(x-3)^2 - (x-8)^2 = x^2 - 6x + 9 - (x^2 - 16x + 64)$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$x^2 - 6x + 9 - x^2 + 16x - 64 = 10x - 55$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(x-3)^2 - (x-8)^2 = ((x-3) - (x-8))((x-3) + (x-8))$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$((x-3) - (x-8))((x-3) + (x-8)) = (5)(2x-11)$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$5(2x-11) \\ge 0$ implies $2x-11 \\ge 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Let \\[f(x) =\n\\begin{cases}\n3x + 5 &\\text{if }x<-3, \\\\\n7-4x&\\text{if }x\\ge -3.\n\\end{cases}\n\\]Find $f(-10)$.",
+            "original-output": "We are given the function\n\\[f(x) =\n\\begin{cases}\n3x + 5 &\\text{if }x<-3, \\\\\n7-4x&\\text{if }x\\ge -3.\n\\end{cases}\n\\]\nWe want to find $f(-10)$. Since $-10 < -3$, we use the first case, so\n\\[f(-10) = 3(-10) + 5 = -30 + 5 = -25.\\]\n\nFinal Answer: The final answer is $\\boxed{-25}$",
+            "claims": [
+                {
+                    "subclaim": "The function f(x) is defined piecewise.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The first case of the function is 3x+5 when x < -3.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The second case of the function is 7-4x when x >= -3.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "We want to evaluate f(-10).",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "-10 is less than -3.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since -10 < -3, we use the first case to evaluate f(-10).",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "f(-10) = 3*(-10) + 5.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "3*(-10) = -30.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "-30 + 5 = -25.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, f(-10) = -25.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is -25.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "If $A$, $B$ and $C$ are positive integers such that $\\frac{A\\sqrt{B}}{C} = \\frac{9}{2\\sqrt{3}}$, what is the value of $A+B+C$ given that $A$ and $C$ have no common prime factors, and $B$ has no perfect-square factors other than 1?",
+            "original-output": "We are given that $\\frac{A\\sqrt{B}}{C} = \\frac{9}{2\\sqrt{3}}$. We want to find the values of $A$, $B$, and $C$ such that $A$, $B$, and $C$ are positive integers, $A$ and $C$ have no common prime factors, and $B$ has no perfect-square factors other than 1.\n\nWe can rewrite the given equation as\n$$ \\frac{A\\sqrt{B}}{C} = \\frac{9}{2\\sqrt{3}} = \\frac{9\\sqrt{3}}{2\\sqrt{3}\\sqrt{3}} = \\frac{9\\sqrt{3}}{2(3)} = \\frac{3\\sqrt{3}}{2} $$\nThus, we have $\\frac{A\\sqrt{B}}{C} = \\frac{3\\sqrt{3}}{2}$.\nComparing the two expressions, we can write\n$$ \\frac{A\\sqrt{B}}{C} = \\frac{3\\sqrt{3}}{2} $$\nWe can equate the terms as follows:\n$$ A = 3k, \\quad \\sqrt{B} = \\sqrt{3}k, \\quad C = 2k $$\nfor some constant $k$.\nSince $\\sqrt{B} = \\sqrt{3}k$, we have $B = 3k^2$.\nSince $B$ has no perfect-square factors other than 1, we must have $k=1$.\nThen $A = 3(1) = 3$, $B = 3(1)^2 = 3$, and $C = 2(1) = 2$.\nWe check that $A$, $B$, and $C$ are positive integers.\nWe also check that $A$ and $C$ have no common prime factors. The prime factors of $A=3$ are 3, and the prime factors of $C=2$ are 2. Since they have no common prime factors, this condition is satisfied.\nFinally, we check that $B$ has no perfect-square factors other than 1. Since $B=3$, this condition is satisfied.\nTherefore, $A=3$, $B=3$, and $C=2$.\nWe want to find $A+B+C = 3+3+2 = 8$.\n\nNow, we write out the argument and find the final answer.\nWe are given $\\frac{A\\sqrt{B}}{C} = \\frac{9}{2\\sqrt{3}}$. We can rewrite the right side as\n$$ \\frac{9}{2\\sqrt{3}} = \\frac{9\\sqrt{3}}{2\\sqrt{3}\\sqrt{3}} = \\frac{9\\sqrt{3}}{2(3)} = \\frac{3\\sqrt{3}}{2} $$\nSo we have $\\frac{A\\sqrt{B}}{C} = \\frac{3\\sqrt{3}}{2}$.\nComparing the two sides, we can write $A=3k$, $\\sqrt{B} = \\sqrt{3}k$, and $C=2k$ for some constant $k$.\nThen $B = 3k^2$. Since $B$ has no perfect-square factors other than 1, we must have $k=1$.\nThus, $A=3(1)=3$, $B=3(1)^2=3$, and $C=2(1)=2$.\nWe check that $A$ and $C$ have no common prime factors. The prime factors of $A=3$ are 3, and the prime factors of $C=2$ are 2. Since they have no common prime factors, this condition is satisfied.\nWe also check that $B$ has no perfect-square factors other than 1. Since $B=3$, this condition is satisfied.\nTherefore, $A=3$, $B=3$, and $C=2$.\nWe want to find $A+B+C = 3+3+2 = 8$.\n\nFinal Answer: The final answer is $\\boxed{8}$",
+            "claims": [
+                {
+                    "subclaim": "This implies $B = 3k^2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since $B$ has no perfect-square factors other than 1, $k$ must equal 1",
+                    "gpt-score": 0.8,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, $A=3$, $B=3$, and $C=2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$A=3$ and $C=2$ have no common prime factors",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$B=3$ has no perfect-square factors other than 1",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$A$, $B$, and $C$ are positive integers",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$A+B+C = 3+3+2 = 8$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 8",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Ten treeks weigh as much as three squigs and one goolee. Two treeks and one goolee are equal in weight to one squig. The combined weight of how many treeks equals the weight of one squig?",
+            "original-output": "Let $t$ be the weight of a treek, $s$ be the weight of a squig, and $g$ be the weight of a goolee. We are given the following information:\n\\begin{enumerate}\n    \\item $10t = 3s + g$\n    \\item $2t + g = s$\n\\end{enumerate}\nWe want to find the number of treeks that equal the weight of one squig, i.e., we want to find $n$ such that $nt = s$.\nFrom equation (2), we have $g = s - 2t$. Substituting this into equation (1), we get:\n$$10t = 3s + (s - 2t)$$\n$$10t = 4s - 2t$$\n$$12t = 4s$$\nDividing both sides by 4, we get:\n$$3t = s$$\nThus, the weight of 3 treeks is equal to the weight of one squig.\nTherefore, $n = 3$.\n\nFinal Answer: The final answer is $\\boxed{3}$",
+            "claims": [
+                {
+                    "subclaim": "The problem defines 't' as the weight of a treek.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The problem defines 's' as the weight of a squig.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The problem defines 'g' as the weight of a goolee.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The equation 10t = 3s + g is given.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The equation 2t + g = s is given.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The goal is to find 'n' such that nt = s.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "From 2t + g = s, it follows that g = s - 2t.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Substituting g = s - 2t into 10t = 3s + g yields 10t = 3s + (s - 2t).",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Simplifying 10t = 3s + (s - 2t) results in 10t = 4s - 2t.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Further simplification of 10t = 4s - 2t gives 12t = 4s.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Dividing both sides of 12t = 4s by 4 results in 3t = s.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, n = 3.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "In a 8 fluid ounce bottle of Vitamin Water, there are 125 calories. How many calories would be contained in a 12 fluid ounce bottle? Express your answer in decimal form.",
+            "original-output": "Let $C$ be the number of calories in a bottle of Vitamin Water, and let $V$ be the volume of the bottle in fluid ounces. We are given that in an 8 fluid ounce bottle, there are 125 calories. We can write this as:\n$$ \\frac{C}{V} = \\frac{125 \\text{ calories}}{8 \\text{ fluid ounces}} $$\nWe want to find the number of calories in a 12 fluid ounce bottle. Let $C_{12}$ be the number of calories in a 12 fluid ounce bottle. We can set up a proportion:\n$$ \\frac{125}{8} = \\frac{C_{12}}{12} $$\nTo solve for $C_{12}$, we can multiply both sides by 12:\n$$ C_{12} = \\frac{125}{8} \\times 12 $$\n$$ C_{12} = \\frac{125 \\times 12}{8} $$\nWe can simplify the fraction by dividing 12 by 4 and 8 by 4:\n$$ C_{12} = \\frac{125 \\times 3}{2} $$\n$$ C_{12} = \\frac{375}{2} $$\nNow, we can divide 375 by 2:\n$$ C_{12} = 187.5 $$\nSo, there would be 187.5 calories in a 12 fluid ounce bottle.\n\nFinal Answer: The final answer is $\\boxed{187.5}$",
+            "claims": [
+                {
+                    "subclaim": "An 8 fluid ounce bottle of Vitamin Water contains 125 calories.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The ratio of calories to fluid ounces is constant for Vitamin Water.",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The calorie-to-volume ratio is 125 calories / 8 fluid ounces.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "We can set up a proportion to find the calories in a 12 fluid ounce bottle.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "12/8 simplifies to 3/2.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "125 * 3 = 375.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "375 / 2 = 187.5.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "A 12 fluid ounce bottle of Vitamin Water contains 187.5 calories.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0
+                ]
+            ]
+        }
+    ]
+}

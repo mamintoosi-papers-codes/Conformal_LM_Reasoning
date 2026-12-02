@@ -1,0 +1,856 @@
+{
+    "data": [
+        {
+            "prompt": "Suppose the roots of the polynomial $x^2 - mx + n$ are positive prime integers (not necessarily distinct). Given that $m < 20,$ how many possible values of $n$ are there?",
+            "original-output": "Let the roots of the polynomial $x^2 - mx + n$ be $p$ and $q$, where $p$ and $q$ are positive prime integers.\nBy Vieta's formulas, we have $p+q = m$ and $pq = n$.\nSince $m < 20$, we have $p+q < 20$.\nWe want to find the number of possible values of $n = pq$.\nWe need to find pairs of prime numbers $p$ and $q$ such that $p+q < 20$.\nWe can list the possible pairs $(p,q)$ with $p \\le q$:\n\\begin{itemize}\n    \\item If $p=2$, then $q < 18$, so $q \\in \\{2,3,5,7,11,13,17\\}$. This gives $n \\in \\{4,6,10,14,22,26,34\\}$.\n    \\item If $p=3$, then $q < 17$, so $q \\in \\{3,5,7,11,13\\}$. This gives $n \\in \\{9,15,21,33,39\\}$.\n    \\item If $p=5$, then $q < 15$, so $q \\in \\{5,7,11,13\\}$. This gives $n \\in \\{25,35,55,65\\}$.\n    \\item If $p=7$, then $q < 13$, so $q \\in \\{7,11\\}$. This gives $n \\in \\{49,77\\}$.\n    \\item If $p=11$, then $q < 9$, so $q \\in \\{7\\}$. This gives $n \\in \\{77\\}$.\n    \\item If $p=13$, then $q < 7$, which is impossible.\n\\end{itemize}\nThe possible values of $n$ are $\\{4,6,9,10,14,15,21,22,25,26,33,34,35,39,49,55,65,77\\}$.\nThe number of possible values of $n$ is 18.\n\nWe list the pairs $(p,q)$ such that $p+q < 20$:\n\\begin{itemize}\n    \\item $2+2=4 < 20$, $n=4$\n    \\item $2+3=5 < 20$, $n=6$\n    \\item $2+5=7 < 20$, $n=10$\n    \\item $2+7=9 < 20$, $n=14$\n    \\item $2+11=13 < 20$, $n=22$\n    \\item $2+13=15 < 20$, $n=26$\n    \\item $2+17=19 < 20$, $n=34$\n    \\item $3+3=6 < 20$, $n=9$\n    \\item $3+5=8 < 20$, $n=15$\n    \\item $3+7=10 < 20$, $n=21$\n    \\item $3+11=14 < 20$, $n=33$\n    \\item $3+13=16 < 20$, $n=39$\n    \\item $5+5=10 < 20$, $n=25$\n    \\item $5+7=12 < 20$, $n=35$\n    \\item $5+11=16 < 20$, $n=55$\n    \\item $5+13=18 < 20$, $n=65$\n    \\item $7+7=14 < 20$, $n=49$\n    \\item $7+11=18 < 20$, $n=77$\n    \\item $11+11=22 > 20$\n\\end{itemize}\nThe possible values of $n$ are $\\{4,6,10,14,22,26,34,9,15,21,33,39,25,35",
+            "claims": [
+                {
+                    "subclaim": "The roots of the polynomial $x^2 - mx + n$ are $p$ and $q$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$p$ and $q$ are positive prime integers.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "By Vieta's formulas, $p+q = m$ and $pq = n$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$m < 20$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, $p+q < 20$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $p=13$, then there are no possible values for $q$ such that $p+q < 20$",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The number of possible values of $n$ is 18.",
+                    "gpt-score": 0.8,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Mike paid $\\$1.25$ for a stamp three years ago. He was just offered double that amount for the stamp. Assuming the stamp's offer price doubles every three years, how many dollars will he be offered in 12 more years?",
+            "original-output": "Let $P_0$ be the initial price Mike paid for the stamp three years ago. We are given that $P_0 = \\$1.25$.\nThe offer price doubles every three years.\nLet $P_n$ be the offer price after $3n$ years from the time Mike bought the stamp.\nWe are given that the current offer price is double the price Mike paid three years ago, so the current offer price is $2 \\times \\$1.25 = \\$2.50$.\nWe want to find the offer price in 12 more years. Since the current time is 3 years after Mike bought the stamp, we want to find the offer price $12+3 = 15$ years after Mike bought the stamp.\nSince the offer price doubles every three years, we can write the offer price after $3n$ years as $P_n = P_0 \\times 2^n$.\nThe current offer price is $P_1 = 1.25 \\times 2^1 = \\$2.50$.\nWe want to find the offer price in 12 more years, which is 15 years after Mike bought the stamp.\nSince the offer price doubles every 3 years, we need to find how many 3-year periods are in 15 years.\nNumber of 3-year periods = $\\frac{15}{3} = 5$.\nSo, the offer price after 15 years is $P_5 = 1.25 \\times 2^5 = 1.25 \\times 32 = 40$.\nHowever, we are given that the current offer price is double the price Mike paid three years ago, which is $2 \\times 1.25 = 2.50$.\nWe want to find the offer price in 12 more years. Since the offer price doubles every three years, we need to find how many 3-year periods are in 12 years.\nNumber of 3-year periods = $\\frac{12}{3} = 4$.\nThe current offer price is $\\$2.50$.\nAfter 3 years, the offer price will be $2.50 \\times 2 = \\$5.00$.\nAfter 6 years, the offer price will be $5.00 \\times 2 = \\$10.00$.\nAfter 9 years, the offer price will be $10.00 \\times 2 = \\$20.00$.\nAfter 12 years, the offer price will be $20.00 \\times 2 = \\$40.00$.\nSo, in 12 more years, the offer price will be $\\$40.00$.\n\nFinal Answer: The final answer is $\\boxed{40}$",
+            "claims": [
+                {
+                    "subclaim": "The initial price Mike paid for the stamp is $1.25.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The offer price doubles every three years.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The current offer price is double the initial price, so it is $2.50.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "We want to find the offer price in 12 more years.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The offer price after 3n years is given by $P_n = P_0 \\times 2^n$ where $P_0$ is the initial price.",
+                    "gpt-score": 0.8,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The current offer price ($P_1$) is $1.25 \\times 2^1 = $2.50.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "We need to find the number of 3-year periods in 15 years (3 years + 12 years).",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "There are 5 three-year periods in 15 years.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The offer price after 15 years would be $1.25 \\times 2^5 = $40.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "We need to find the number of 3-year periods in 12 years.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "There are 4 three-year periods in 12 years.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The offer price in 12 more years will be $40.00.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "What is the value of $x$ in the equation $(17^6-17^5)\\div16=17^x$?",
+            "original-output": "We are given the equation $(17^6-17^5)\\div16=17^x$.\nWe can factor out $17^5$ from the expression $17^6-17^5$:\n$17^6-17^5 = 17^5(17-1) = 17^5(16)$.\nThen the equation becomes\n$\\frac{17^5(16)}{16} = 17^x$.\nSince $16 \\neq 0$, we can divide both the numerator and denominator by 16 to get\n$17^5 = 17^x$.\nSince the bases are equal, we can equate the exponents:\n$5 = x$.\nTherefore, $x=5$.\n\nFinal Answer: The final answer is $\\boxed{5}$",
+            "claims": [
+                {
+                    "subclaim": "The equation is $(17^6-17^5)\\div16=17^x$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$17^6-17^5$ can be factored as $17^5(17-1)$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$17-1 = 16$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$17^6-17^5 = 17^5(16)$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since $16 \\neq 0$, we can divide both the numerator and denominator by 16.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$17^5 = 17^x$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If the bases are equal, the exponents must be equal.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, $x=5$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 5",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "At constant temperature, the pressure of a sample of gas is inversely proportional to its volume. I have some hydrogen in a 3.67 liter container with a pressure of 4 kPa. If I move all of it to a 1.835 liter container at the same temperature, what will the new pressure be in kPa?",
+            "original-output": "Let $P_1$ be the initial pressure and $V_1$ be the initial volume of the hydrogen gas.\nLet $P_2$ be the new pressure and $V_2$ be the new volume of the hydrogen gas.\nWe are given that the pressure of a sample of gas is inversely proportional to its volume at constant temperature. This can be written as:\n$$P \\propto \\frac{1}{V}$$\nThis means that $P \\cdot V = k$, where $k$ is a constant.\nTherefore, $P_1 V_1 = P_2 V_2$.\nWe are given:\n$V_1 = 3.67$ liters\n$P_1 = 4$ kPa\n$V_2 = 1.835$ liters\nWe want to find $P_2$.\nUsing the equation $P_1 V_1 = P_2 V_2$, we have:\n$4 \\cdot 3.67 = P_2 \\cdot 1.835$\n$14.68 = 1.835 P_2$\n$P_2 = \\frac{14.68}{1.835}$\n$P_2 \\approx 8.00$ kPa\nTherefore, the new pressure will be approximately 8.00 kPa.\n\nFinal Answer: The final answer is $\\boxed{8}$",
+            "claims": [
+                {
+                    "subclaim": "$P_1$ is the initial pressure of the hydrogen gas.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$V_1$ is the initial volume of the hydrogen gas.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$P_2$ is the new pressure of the hydrogen gas.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$V_2$ is the new volume of the hydrogen gas.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Pressure and volume are inversely proportional at constant temperature.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$P \\cdot V = k$, where $k$ is a constant.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$P_1 V_1 = P_2 V_2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$V_1 = 3.67$ liters",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$P_1 = 4$ kPa",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$V_2 = 1.835$ liters",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$P_2 \\approx 8.00$ kPa",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Evaluate the expression $a^3\\cdot a^2$ if $a= 5$.",
+            "original-output": "We are given the expression $a^3 \\cdot a^2$ and we are told that $a=5$.\nWe can simplify the expression using the property of exponents that $a^m \\cdot a^n = a^{m+n}$.\nSo, $a^3 \\cdot a^2 = a^{3+2} = a^5$.\nNow, we substitute $a=5$ into the expression $a^5$ to get $5^5$.\nWe calculate $5^5 = 5 \\cdot 5 \\cdot 5 \\cdot 5 \\cdot 5 = 25 \\cdot 25 \\cdot 5 = 625 \\cdot 5 = 3125$.\n\nTherefore, $a^3 \\cdot a^2 = 5^3 \\cdot 5^2 = 125 \\cdot 25 = 3125$.\n\nFinal Answer: The final answer is $\\boxed{3125}$",
+            "claims": [
+                {
+                    "subclaim": "The expression is $a^3 \\cdot a^2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The value of $a$ is 5.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Substituting $a=5$ into $a^5$ results in $5^5$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$5^5 = 5 \\cdot 5 \\cdot 5 \\cdot 5 \\cdot 5$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$5^5$ equals 3125.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$5^3 = 125$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$5^2 = 25$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$125 \\cdot 25 = 3125$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 3125.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0
+                ]
+            ]
+        }
+    ]
+}

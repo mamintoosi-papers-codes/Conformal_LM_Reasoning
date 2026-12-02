@@ -1,0 +1,1048 @@
+{
+    "data": [
+        {
+            "prompt": "Compute the range of the function $f(x) = \\sqrt{x^2}$.",
+            "original-output": "The function is given by $f(x) = \\sqrt{x^2}$.\nWe know that $x^2 \\ge 0$ for all real numbers $x$.\nSince the square root function only accepts non-negative values, we have $\\sqrt{x^2} \\ge 0$.\nAlso, $\\sqrt{x^2} = |x|$.\nThe absolute value of a real number is always non-negative.\nThus, $f(x) = \\sqrt{x^2} = |x| \\ge 0$.\nFor any non-negative real number $y$, we can find a value of $x$ such that $f(x) = y$.\nFor example, if $y = 0$, we can choose $x = 0$, so $f(0) = \\sqrt{0^2} = 0$.\nIf $y > 0$, we can choose $x = y$, so $f(y) = \\sqrt{y^2} = |y| = y$ since $y > 0$.\nTherefore, the range of $f(x) = \\sqrt{x^2}$ is the set of all non-negative real numbers, which is $[0, \\infty)$.\n\nFinal Answer: The final answer is $\\boxed{[0, \\infty)}$",
+            "claims": [
+                {
+                    "subclaim": "For all real numbers x, x squared is greater than or equal to 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The square root function is only defined for non-negative inputs.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The square root of x squared is greater than or equal to 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The square root of x squared is equal to the absolute value of x.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The absolute value of any real number is non-negative.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, f(x) = sqrt(x^2) = |x| is greater than or equal to 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "For any non-negative real number y, there exists an x such that f(x) = y.",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "f(0) = 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If y is greater than 0, then f(y) = y.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The range of f(x) = sqrt(x^2) includes all non-negative real numbers.",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The range of f(x) = sqrt(x^2) is [0, infinity).",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is [0, infinity).",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "If $(2x+5)(x-3)=14$, find the sum of the possible values of $x$.",
+            "original-output": "We are given the equation $(2x+5)(x-3)=14$. We first expand the left side:\n$$2x(x-3) + 5(x-3) = 14$$\n$$2x^2 - 6x + 5x - 15 = 14$$\n$$2x^2 - x - 15 = 14$$\n$$2x^2 - x - 15 - 14 = 0$$\n$$2x^2 - x - 29 = 0$$\nLet $x_1$ and $x_2$ be the possible values of $x$. We want to find the sum of the possible values of $x$, which is $x_1 + x_2$.\nFor a quadratic equation of the form $ax^2 + bx + c = 0$, the sum of the roots is given by $-\\frac{b}{a}$. In this case, $a=2$, $b=-1$, and $c=-29$.\nTherefore, the sum of the possible values of $x$ is\n$$x_1 + x_2 = -\\frac{-1}{2} = \\frac{1}{2}$$\n\nThus, the sum of the possible values of $x$ is $\\frac{1}{2}$.\n\nFinal Answer: The final answer is $\\boxed{\\frac{1}{2}}$",
+            "claims": [
+                {
+                    "subclaim": "The equation is $(2x+5)(x-3)=14$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Expanding $(2x+5)(x-3)$ results in $2x^2 - 6x + 5x - 15$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Simplifying $2x^2 - 6x + 5x - 15$ gives $2x^2 - x - 15$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$2x^2 - x - 15 = 14$ is equivalent to $2x^2 - x - 29 = 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "In the equation $2x^2 - x - 29 = 0$, $a=2$, $b=-1$, and $c=-29$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Find all positive integer values of $c$ such that the equation $x^2-7x+c=0$ only has roots that are real and rational. Express them in decreasing order, separated by commas.",
+            "original-output": "Let the given equation be $x^2 - 7x + c = 0$.\nFor the roots to be real and rational, the discriminant must be a perfect square. The discriminant is given by\n$$D = b^2 - 4ac = (-7)^2 - 4(1)(c) = 49 - 4c$$\nWe need $49 - 4c$ to be a perfect square, say $k^2$, where $k$ is a non-negative integer.\nSo, $49 - 4c = k^2$.\nSince $c$ is a positive integer, we have $4c > 0$, so $49 - 4c < 49$.\nAlso, $49 - 4c \\ge 0$, so $4c \\le 49$, which means $c \\le \\frac{49}{4} = 12.25$.\nSince $c$ is a positive integer, we have $1 \\le c \\le 12$.\nWe have $49 - 4c = k^2$, so $4c = 49 - k^2$. Since $4c$ is divisible by 4, $49 - k^2$ must be divisible by 4.\nSince $49 \\equiv 1 \\pmod{4}$, we must have $k^2 \\equiv 1 \\pmod{4}$. This means that $k$ must be odd.\nLet $k = 2n+1$ for some non-negative integer $n$. Then $k^2 = (2n+1)^2 = 4n^2 + 4n + 1$.\nSo, $49 - 4c = 4n^2 + 4n + 1$.\n$48 - 4c = 4n^2 + 4n$\n$12 - c = n^2 + n = n(n+1)$\n$c = 12 - n(n+1)$\nSince $c$ is a positive integer, we must have $12 - n(n+1) > 0$, so $n(n+1) < 12$.\nWe can test values of $n$:\nIf $n=0$, $n(n+1) = 0$, so $c = 12 - 0 = 12$.\nIf $n=1$, $n(n+1) = 1(2) = 2$, so $c = 12 - 2 = 10$.\nIf $n=2$, $n(n+1) = 2(3) = 6$, so $c = 12 - 6 = 6$.\nIf $n=3$, $n(n+1) = 3(4) = 12$, so $c = 12 - 12 = 0$. But $c$ must be positive, so we stop at $n=2$.\nThe possible values of $c$ are 12, 10, 6.\nWe can check these values:\nIf $c=12$, $x^2 - 7x + 12 = 0$, so $(x-3)(x-4) = 0$, and $x=3,4$.\nIf $c=10$, $x^2 - 7x + 10 = 0$, so $(x-2)(x-5) = 0$, and $x=2,5$.\nIf $c=6$, $x^2 - 7x + 6 = 0$, so $(x-1)(x-6) = 0$, and $x=1,6$.\nThe values of $c$ are 12, 10, 6.\nIn decreasing order, the values of $c$ are 12, 10, 6.\n\nFinal Answer: The final answer is $\\boxed{12, 10, 6}$",
+            "claims": [
+                {
+                    "subclaim": "The discriminant of the quadratic equation $x^2 - 7x + c = 0$ is $49 - 4c$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "For the roots to be real and rational, the discriminant must be a perfect square.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since $c$ is a positive integer, $1 \\le c \\le 12$.",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$49 - k^2$ must be divisible by 4.",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$k$ must be odd.",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$c = 12 - n(n+1)$",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$n(n+1) < 12$",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $n=0$, then $c=12$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $n=1$, then $c=10$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $n=2$, then $c=6$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $c=12$, the roots are 3 and 4.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $c=10$, the roots are 2 and 5.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $c=6$, the roots are 1 and 6.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "If $a$ and $b$ are the solutions to the equation $x^{2} - 5x + 9= 0$, what is the value of $(a - 1)(b - 1)$?",
+            "original-output": "Let $a$ and $b$ be the solutions to the equation $x^2 - 5x + 9 = 0$.\nBy Vieta's formulas, we have $a+b = 5$ and $ab = 9$.\nWe want to find the value of $(a-1)(b-1)$.\nExpanding the expression, we have\n$(a-1)(b-1) = ab - a - b + 1 = ab - (a+b) + 1$.\nSubstituting the values of $a+b$ and $ab$ from Vieta's formulas, we get\n$(a-1)(b-1) = 9 - 5 + 1 = 4 + 1 = 5$.\n\nThus, $(a-1)(b-1) = 5$.\n\nFinal Answer: The final answer is $\\boxed{5}$",
+            "claims": [
+                {
+                    "subclaim": "The equation is $x^2 - 5x + 9 = 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "a and b are the solutions to the equation $x^2 - 5x + 9 = 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "By Vieta's formulas, the sum of the roots is equal to the negative of the coefficient of the x term.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "By Vieta's formulas, $a+b = 5$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "By Vieta's formulas, the product of the roots is equal to the constant term.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$ab = 9$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "We want to find the value of $(a-1)(b-1)$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(a-1)(b-1) = ab - a - b + 1$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(a-1)(b-1) = ab - (a+b) + 1$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Substituting $a+b = 5$ and $ab = 9$ into the expression, we get $(a-1)(b-1) = 9 - 5 + 1$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$9 - 5 + 1 = 5$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(a-1)(b-1) = 5$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "The two solutions of the equation $x^2+bx+48=0$ are in the ratio of 3 to 1 for some values of $b$. What is the largest possible value of $b$?",
+            "original-output": "Let the two solutions of the equation $x^2+bx+48=0$ be $3r$ and $r$.\nBy Vieta's formulas, the sum of the roots is $-b$ and the product of the roots is 48.\nThus, we have\n$$3r+r = -b \\Rightarrow 4r = -b$$\n$$(3r)(r) = 48 \\Rightarrow 3r^2 = 48 \\Rightarrow r^2 = 16 \\Rightarrow r = \\pm 4$$\nIf $r=4$, then $4r = 4(4) = 16 = -b$, so $b = -16$.\nIf $r=-4$, then $4r = 4(-4) = -16 = -b$, so $b = 16$.\nThe possible values of $b$ are $-16$ and $16$.\nThe largest possible value of $b$ is 16.\n\nWe can check the solutions.\nIf $b=-16$, the equation is $x^2-16x+48=0$.\nThe roots are $x = \\frac{16 \\pm \\sqrt{16^2-4(48)}}{2} = \\frac{16 \\pm \\sqrt{256-192}}{2} = \\frac{16 \\pm \\sqrt{64}}{2} = \\frac{16 \\pm 8}{2}$.\nThe roots are $\\frac{16+8}{2} = \\frac{24}{2} = 12$ and $\\frac{16-8}{2} = \\frac{8}{2} = 4$.\nThe ratio of the roots is $\\frac{12}{4} = 3$, so the roots are in the ratio of 3 to 1.\nIf $b=16$, the equation is $x^2+16x+48=0$.\nThe roots are $x = \\frac{-16 \\pm \\sqrt{16^2-4(48)}}{2} = \\frac{-16 \\pm \\sqrt{256-192}}{2} = \\frac{-16 \\pm \\sqrt{64}}{2} = \\frac{-16 \\pm 8}{2}$.\nThe roots are $\\frac{-16+8}{2} = \\frac{-8}{2} = -4$ and $\\frac{-16-8}{2} = \\frac{-24}{2} = -12$.\nThe ratio of the roots is $\\frac{-4}{-12} = \\frac{1}{3}$ or $\\frac{-12}{-4} = 3$, so the roots are in the ratio of 3 to 1.\n\nThe largest possible value of $b$ is 16.\n\nFinal Answer: The final answer is $\\boxed{16}$",
+            "claims": [
+                {
+                    "subclaim": "The sum of the roots of $x^2+bx+48=0$ is $-b$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The product of the roots of $x^2+bx+48=0$ is 48",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $3r$ and $r$ are the roots, then $3r + r = -b$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $3r$ and $r$ are the roots, then $(3r)(r) = 48$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "From $3r^2 = 48$, we get $r^2 = 16$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "From $r^2 = 16$, we get $r = 4$ or $r = -4$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $r=4$, then $4r = 16 = -b$, so $b = -16$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $r=-4$, then $4r = -16 = -b$, so $b = 16$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The possible values of $b$ are $-16$ and $16$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $b=-16$, the roots of $x^2-16x+48=0$ are 12 and 4",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $b=16$, the roots of $x^2+16x+48=0$ are -4 and -12",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The largest possible value of $b$ is 16",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        }
+    ]
+}

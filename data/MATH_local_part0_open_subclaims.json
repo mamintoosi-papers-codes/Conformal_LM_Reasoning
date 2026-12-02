@@ -1,0 +1,652 @@
+{
+    "data": [
+        {
+            "prompt": "How many vertical asymptotes does the graph of $y=\\frac{2}{x^2+x-6}$ have?",
+            "original-output": "To find the vertical asymptotes of the graph of $y=\\frac{2}{x^2+x-6}$, we need to find the values of $x$ for which the denominator is equal to zero and the numerator is not equal to zero.\nThe denominator is $x^2+x-6$. We set it equal to zero and solve for $x$:\n$$x^2+x-6=0$$\nWe can factor the quadratic expression as follows:\n$$(x+3)(x-2)=0$$\nThis gives us two possible values for $x$:\n$$x+3=0 \\Rightarrow x=-3$$\n$$x-2=0 \\Rightarrow x=2$$\nThe numerator is $2$, which is a constant and is never equal to zero. Therefore, the vertical asymptotes occur at $x=-3$ and $x=2$.\nThe graph of $y=\\frac{2}{x^2+x-6}$ has vertical asymptotes at $x=-3$ and $x=2$.\nThus, there are two vertical asymptotes.\n\nFinal Answer: The final answer is $\\boxed{2}$",
+            "claims": [
+                {
+                    "subclaim": "The vertical asymptotes of a rational function occur where the denominator is zero and the numerator is non-zero.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Setting the denominator equal to zero gives the equation $x^2+x-6=0$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The quadratic expression $x^2+x-6$ factors as $(x+3)(x-2)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The solutions to the equation $(x+3)(x-2)=0$ are $x=-3$ and $x=2$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The numerator $2$ is never equal to zero.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, the vertical asymptotes occur at $x=-3$ and $x=2$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "There are two vertical asymptotes.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 2.",
+                    "gpt-score": 0.8,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "What is the positive difference between $120\\%$ of 30 and $130\\%$ of 20?",
+            "original-output": "Let $A$ be $120\\%$ of 30. Then $A = 1.20 \\times 30 = 1.2 \\times 30 = 36$.\nLet $B$ be $130\\%$ of 20. Then $B = 1.30 \\times 20 = 1.3 \\times 20 = 26$.\nThe positive difference between $A$ and $B$ is $|A - B| = |36 - 26| = |10| = 10$.\n\nThus, the positive difference between $120\\%$ of 30 and $130\\%$ of 20 is 10.\n\nFinal Answer: The final answer is $\\boxed{10}$",
+            "claims": [
+                {
+                    "subclaim": "120% of 30 is calculated as 1.20 * 30",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "1.20 * 30 equals 36",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "130% of 20 is calculated as 1.30 * 20",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "1.30 * 20 equals 26",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "A is equal to 36",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "B is equal to 26",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The positive difference between A and B is calculated as |A - B|",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "|36 - 26| equals |10|",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "|10| equals 10",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The positive difference between A and B is 10",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The positive difference between 120% of 30 and 130% of 20 is 10",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 10",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Find $x$ such that $\\lceil x \\rceil + x = \\dfrac{23}{7}$. Express $x$ as a common fraction.",
+            "original-output": "Let $x$ be a real number. We are given the equation $\\lceil x \\rceil + x = \\dfrac{23}{7}$.\nLet $n = \\lceil x \\rceil$, where $n$ is an integer. Then $n-1 < x \\le n$.\nSubstituting $n = \\lceil x \\rceil$ into the equation, we have $n + x = \\dfrac{23}{7}$.\nThus, $x = \\dfrac{23}{7} - n$.\nSince $n-1 < x \\le n$, we have $n-1 < \\dfrac{23}{7} - n \\le n$.\nWe have two inequalities:\n1) $n-1 < \\dfrac{23}{7} - n$\n$2n < \\dfrac{23}{7} + 1 = \\dfrac{30}{7}$\n$n < \\dfrac{15}{7} = 2\\dfrac{1}{7}$\nSince $n$ is an integer, $n \\le 2$.\n2) $\\dfrac{23}{7} - n \\le n$\n$\\dfrac{23}{7} \\le 2n$\n$n \\ge \\dfrac{23}{14} = 1\\dfrac{9}{14}$\nSince $n$ is an integer, $n \\ge 2$.\nCombining the two inequalities, we have $n \\le 2$ and $n \\ge 2$, so $n=2$.\nThen $x = \\dfrac{23}{7} - n = \\dfrac{23}{7} - 2 = \\dfrac{23}{7} - \\dfrac{14}{7} = \\dfrac{9}{7}$.\nWe check that $\\lceil x \\rceil = \\lceil \\dfrac{9}{7} \\rceil = \\lceil 1\\dfrac{2}{7} \\rceil = 2$.\nThen $\\lceil x \\rceil + x = 2 + \\dfrac{9}{7} = \\dfrac{14}{7} + \\dfrac{9}{7} = \\dfrac{23}{7}$, which is the given equation.\nTherefore, $x = \\dfrac{9}{7}$.\n\nFinal Answer: The final answer is $\\boxed{\\frac{9}{7}}$",
+            "claims": [
+                {
+                    "subclaim": "$n = \\lceil x \\rceil$ where $n$ is an integer.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$n-1 < x \\le n$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, $n=2$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Evaluate $i^5+i^{-25}+i^{45}$.",
+            "original-output": "We want to evaluate $i^5+i^{-25}+i^{45}$.\nRecall that $i = \\sqrt{-1}$, so $i^2 = -1$, $i^3 = -i$, and $i^4 = 1$.\nWe can write $i^5 = i^{4+1} = i^4 \\cdot i^1 = 1 \\cdot i = i$.\nWe can write $i^{-25} = \\frac{1}{i^{25}}$. Since $25 = 4 \\cdot 6 + 1$, we have $i^{25} = i^{4 \\cdot 6 + 1} = (i^4)^6 \\cdot i^1 = 1^6 \\cdot i = i$.\nTherefore, $i^{-25} = \\frac{1}{i} = \\frac{1}{i} \\cdot \\frac{-i}{-i} = \\frac{-i}{-i^2} = \\frac{-i}{-(-1)} = \\frac{-i}{1} = -i$.\nWe can write $i^{45} = i^{4 \\cdot 11 + 1} = (i^4)^{11} \\cdot i^1 = 1^{11} \\cdot i = i$.\nThus, $i^5+i^{-25}+i^{45} = i + (-i) + i = i - i + i = i$.\n\nFinal Answer: The final answer is $\\boxed{i}$",
+            "claims": [
+                {
+                    "subclaim": "$i^2 = -1$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$i^3 = -i$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$i^4 = 1$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$i^5 = i$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$i + (-i) + i = i$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "If $2^8=4^x$, what is the value of $x$?",
+            "original-output": "We are given the equation $2^8 = 4^x$. We want to find the value of $x$.\nWe can rewrite the equation as $2^8 = (2^2)^x$.\nUsing the property of exponents $(a^b)^c = a^{bc}$, we have $2^8 = 2^{2x}$.\nSince the bases are equal, we can set the exponents equal to each other:\n$8 = 2x$.\nDividing both sides by 2, we get\n$x = \\frac{8}{2} = 4$.\n\nThus, the value of $x$ is 4.\n\nWe can check our answer by substituting $x=4$ into the original equation:\n$4^x = 4^4 = (2^2)^4 = 2^{2 \\cdot 4} = 2^8$.\nSince $2^8 = 4^4$, our answer is correct.\n\nFinal Answer: The final answer is $\\boxed{4}$",
+            "claims": [
+                {
+                    "subclaim": "The given equation is $2^8 = 4^x$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$4^x$ can be rewritten as $(2^2)^x$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If the bases are equal, the exponents must be equal.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Setting the exponents equal gives $8 = 2x$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Dividing both sides of $8 = 2x$ by 2 results in $x = 4$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Substituting $x=4$ into the original equation yields $2^8 = 4^4$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$4^4$ is equal to $(2^2)^4$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(2^2)^4$ simplifies to $2^8$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since $2^8 = 2^8$, the solution $x=4$ is correct.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The value of $x$ is 4.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        }
+    ]
+}

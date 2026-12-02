@@ -1,0 +1,666 @@
+{
+    "data": [
+        {
+            "prompt": "If $9^{18n}=27^{24}$, find $n$.",
+            "original-output": "We are given the equation $9^{18n} = 27^{24}$. We want to find the value of $n$.\nWe can rewrite both sides of the equation with the same base. Since $9 = 3^2$ and $27 = 3^3$, we can rewrite the equation as\n$(3^2)^{18n} = (3^3)^{24}$.\nUsing the property $(a^b)^c = a^{bc}$, we have\n$3^{2(18n)} = 3^{3(24)}$.\n$3^{36n} = 3^{72}$.\nSince the bases are equal, we can equate the exponents:\n$36n = 72$.\nDividing both sides by 36, we get\n$n = \\frac{72}{36} = 2$.\nTherefore, $n=2$.\n\nWe can check our answer by substituting $n=2$ into the original equation:\n$9^{18(2)} = 9^{36} = (3^2)^{36} = 3^{72}$.\n$27^{24} = (3^3)^{24} = 3^{72}$.\nSince $3^{72} = 3^{72}$, our answer is correct.\n\nFinal Answer: The final answer is $\\boxed{2}$",
+            "claims": [
+                {
+                    "subclaim": "$9$ can be expressed as $3^2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$27$ can be expressed as $3^3$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since the bases are equal, the exponents must be equal: $36n = 72$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Dividing both sides of $36n = 72$ by 36 results in $n = 2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "For what real values of $x$ is $-4<x^{4}+4x^{2}<21$ satisfied? Express your answer in interval notation.",
+            "original-output": "Let $y = x^2$. Then the inequality becomes $-4 < y^2 + 4y < 21$.\nWe can split this into two inequalities:\n\\begin{enumerate}\n    \\item $y^2 + 4y > -4$\n    \\item $y^2 + 4y < 21$\n\\end{enumerate}\nFor the first inequality, $y^2 + 4y + 4 > 0$, which is $(y+2)^2 > 0$. This is true for all $y \\neq -2$. Since $y = x^2$, we have $x^2 \\neq -2$, which is true for all real values of $x$.\n\nFor the second inequality, $y^2 + 4y - 21 < 0$. We can factor the quadratic as $(y+7)(y-3) < 0$. This inequality is satisfied when $-7 < y < 3$.\nSince $y = x^2$, we have $-7 < x^2 < 3$.\nSince $x^2$ is always non-negative, we have $0 \\le x^2 < 3$.\nTaking the square root of the inequality $x^2 < 3$, we get $-\\sqrt{3} < x < \\sqrt{3}$.\nSince $x^2 \\ge 0$, we have $0 \\le x^2 < 3$.\nThus, we have $-\\sqrt{3} < x < \\sqrt{3}$.\nIn interval notation, the solution is $(-\\sqrt{3}, \\sqrt{3})$.\n\nNow we write out the argument and find the final answer.\nLet $y = x^2$. Then the inequality becomes $-4 < y^2 + 4y < 21$.\nWe can split this into two inequalities:\n\\begin{enumerate}\n    \\item $y^2 + 4y > -4$\n    \\item $y^2 + 4y < 21$\n\\end{enumerate}\nFor the first inequality, $y^2 + 4y + 4 > 0$, which is $(y+2)^2 > 0$. This is true for all $y \\neq -2$. Since $y = x^2$, we have $x^2 \\neq -2$, which is true for all real values of $x$.\n\nFor the second inequality, $y^2 + 4y - 21 < 0$. We can factor the quadratic as $(y+7)(y-3) < 0$. This inequality is satisfied when $-7 < y < 3$.\nSince $y = x^2$, we have $-7 < x^2 < 3$.\nSince $x^2$ is always non-negative, we have $0 \\le x^2 < 3$.\nTaking the square root of the inequality $x^2 < 3$, we get $-\\sqrt{3} < x < \\sqrt{3}$.\nSince $x^2 \\ge 0$, we have $0 \\le x^2 < 3$.\nThus, we have $-\\sqrt{3} < x < \\sqrt{3}$.\nIn interval notation, the solution is $(-\\sqrt{3}, \\sqrt{3})$.\n\nFinal Answer: The final answer is $\\boxed{(-\\sqrt{3}, \\sqrt{3})}$",
+            "claims": [
+                {
+                    "subclaim": "The given inequality is $-4 < y^2 + 4y < 21$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The inequality can be split into $y^2 + 4y > -4$ and $y^2 + 4y < 21$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$y^2 + 4y + 4 > 0$ is equivalent to $(y+2)^2 > 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(y+2)^2 > 0$ is true for all $y \\neq -2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since $y = x^2$, $x^2 \\neq -2$ is true for all real $x$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$y^2 + 4y - 21 < 0$ factors as $(y+7)(y-3) < 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The inequality $(y+7)(y-3) < 0$ is satisfied when $-7 < y < 3$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since $y = x^2$, we have $-7 < x^2 < 3$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since $x^2$ is non-negative, $0 \\le x^2 < 3$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "If we write $\\sqrt{2}+\\frac{1}{\\sqrt{2}} + \\sqrt{3} + \\frac{1}{\\sqrt{3}}$ in the form $\\dfrac{a\\sqrt{2} + b\\sqrt{3}}{c}$ such that $a$, $b$, and $c$ are positive integers and $c$ is as small as possible, then what is $a+b+c$?",
+            "original-output": "We are given the expression $\\sqrt{2}+\\frac{1}{\\sqrt{2}} + \\sqrt{3} + \\frac{1}{\\sqrt{3}}$. We can rewrite this as\n$$ \\sqrt{2} + \\frac{1}{\\sqrt{2}} + \\sqrt{3} + \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{2}\\cdot\\sqrt{2}}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}} + \\frac{\\sqrt{3}\\cdot\\sqrt{3}}{\\sqrt{3}} + \\frac{1}{\\sqrt{3}} = \\frac{2}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}} + \\frac{3}{\\sqrt{3}} + \\frac{1}{\\sqrt{3}} = \\frac{3}{\\sqrt{2}} + \\frac{4}{\\sqrt{3}} $$\nNow we rationalize the denominators:\n$$ \\frac{3}{\\sqrt{2}} + \\frac{4}{\\sqrt{3}} = \\frac{3\\sqrt{2}}{\\sqrt{2}\\sqrt{2}} + \\frac{4\\sqrt{3}}{\\sqrt{3}\\sqrt{3}} = \\frac{3\\sqrt{2}}{2} + \\frac{4\\sqrt{3}}{3} $$\nTo combine these fractions, we find a common denominator, which is $2 \\cdot 3 = 6$.\n$$ \\frac{3\\sqrt{2}}{2} + \\frac{4\\sqrt{3}}{3} = \\frac{3\\sqrt{2} \\cdot 3}{2 \\cdot 3} + \\frac{4\\sqrt{3} \\cdot 2}{3 \\cdot 2} = \\frac{9\\sqrt{2}}{6} + \\frac{8\\sqrt{3}}{6} = \\frac{9\\sqrt{2} + 8\\sqrt{3}}{6} $$\nThus, we have the expression in the form $\\frac{a\\sqrt{2} + b\\sqrt{3}}{c}$ with $a=9$, $b=8$, and $c=6$.\nWe want to find $a+b+c = 9+8+6 = 23$.\n\nFinal Answer: The final answer is $\\boxed{23}$",
+            "claims": [
+                {
+                    "subclaim": "$a+b+c = 9+8+6 = 23$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Let $(x,y)$ be an ordered pair of real numbers that satisfies the equation $x^2+y^2=14x+48y$. What is the maximum value of $y$?",
+            "original-output": "We are given the equation $x^2+y^2=14x+48y$. We can rewrite this equation as\n$$x^2 - 14x + y^2 - 48y = 0$$\nCompleting the square for the $x$ terms and the $y$ terms, we have\n$$(x^2 - 14x + 49) + (y^2 - 48y + 576) = 49 + 576$$\n$$(x-7)^2 + (y-24)^2 = 625 = 25^2$$\nThis is the equation of a circle with center $(7,24)$ and radius $25$.\nWe want to find the maximum value of $y$. Since the center of the circle is $(7,24)$ and the radius is $25$, the maximum value of $y$ is $24+25 = 49$.\nThe minimum value of $y$ is $24-25 = -1$.\nThe maximum value of $x$ is $7+25 = 32$.\nThe minimum value of $x$ is $7-25 = -18$.\n\nThe maximum value of $y$ is the $y$-coordinate of the center plus the radius, which is $24+25=49$.\nTo verify this, we can find the value of $x$ when $y=49$.\n$(x-7)^2 + (49-24)^2 = 625$\n$(x-7)^2 + (25)^2 = 625$\n$(x-7)^2 + 625 = 625$\n$(x-7)^2 = 0$\n$x-7 = 0$\n$x = 7$\nSo the point $(7,49)$ is on the circle.\n\nFinal Answer: The final answer is $\\boxed{49}$",
+            "claims": [
+                {
+                    "subclaim": "The equation $x^2+y^2=14x+48y$ can be rewritten as $x^2 - 14x + y^2 - 48y = 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Completing the square for $x^2 - 14x$ results in $(x-7)^2 - 49$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Completing the square for $y^2 - 48y$ results in $(y-24)^2 - 576$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The equation $x^2 - 14x + y^2 - 48y = 0$ can be rewritten as $(x-7)^2 + (y-24)^2 = 625$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The maximum value of $y$ on the circle is the $y$-coordinate of the center plus the radius",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The maximum value of $y$ is $24+25=49$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The minimum value of $y$ is $24-25=-1$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The maximum value of $x$ is $7+25=32$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The minimum value of $x$ is $7-25=-18$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The point $(7,49)$ lies on the circle $(x-7)^2 + (y-24)^2 = 625$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 49",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Expand $(2x^5 + 3x^2)(x^4 - 4x^2 + 3x - 8)$.",
+            "original-output": "To expand the expression $(2x^5 + 3x^2)(x^4 - 4x^2 + 3x - 8)$, we distribute each term in the first factor to each term in the second factor.\n\\begin{align*} (2x^5 + 3x^2)(x^4 - 4x^2 + 3x - 8) &= 2x^5(x^4 - 4x^2 + 3x - 8) + 3x^2(x^4 - 4x^2 + 3x - 8) \\\\ &= 2x^5(x^4) - 2x^5(4x^2) + 2x^5(3x) - 2x^5(8) + 3x^2(x^4) - 3x^2(4x^2) + 3x^2(3x) - 3x^2(8) \\\\ &= 2x^9 - 8x^7 + 6x^6 - 16x^5 + 3x^6 - 12x^4 + 9x^3 - 24x^2 \\end{align*}\nNow we combine like terms:\n$$ 2x^9 - 8x^7 + (6x^6 + 3x^6) - 16x^5 - 12x^4 + 9x^3 - 24x^2 $$\n$$ 2x^9 - 8x^7 + 9x^6 - 16x^5 - 12x^4 + 9x^3 - 24x^2 $$\nSo the expanded expression is $2x^9 - 8x^7 + 9x^6 - 16x^5 - 12x^4 + 9x^3 - 24x^2$.\n\nFinal Answer: The final answer is $\\boxed{2x^9 - 8x^7 + 9x^6 - 16x^5 - 12x^4 + 9x^3 - 24x^2}$",
+            "claims": [
+                {
+                    "subclaim": "Expanding a product of polynomials involves distributing each term of the first polynomial to each term of the second polynomial.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$2x^5(x^4) = 2x^9$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$2x^5(-4x^2) = -8x^7$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$2x^5(3x) = 6x^6$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$2x^5(-8) = -16x^5$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$3x^2(x^4) = 3x^6$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$3x^2(-4x^2) = -12x^4$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$3x^2(3x) = 9x^3$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$3x^2(-8) = -24x^2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$6x^6 + 3x^6 = 9x^6$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The expanded form of $(2x^5 + 3x^2)(x^4 - 4x^2 + 3x - 8)$ is $2x^9 - 8x^7 + 9x^6 - 16x^5 - 12x^4 + 9x^3 - 24x^2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is $2x^9 - 8x^7 + 9x^6 - 16x^5 - 12x^4 + 9x^3 - 24x^2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        }
+    ]
+}

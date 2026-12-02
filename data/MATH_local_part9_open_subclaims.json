@@ -1,0 +1,740 @@
+{
+    "data": [
+        {
+            "prompt": "Evaluate $(1+2i)6-3i$.",
+            "original-output": "To evaluate $(1+2i)6-3i$, we first distribute the 6 to the terms inside the parentheses:\n$(1+2i)6 = 1(6) + 2i(6) = 6 + 12i$.\nNow we substitute this back into the expression:\n$(1+2i)6-3i = (6+12i) - 3i$.\nWe combine the real parts and the imaginary parts:\n$6+12i-3i = 6 + (12-3)i = 6 + 9i$.\n\nThus, $(1+2i)6-3i = 6+9i$.\n\nFinal Answer: The final answer is $\\boxed{6+9i}$",
+            "claims": [
+                {
+                    "subclaim": "1 * 6 = 6",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "2 * 6 = 12",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "(1+2i)6 = 6 + 12i",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "(1+2i)6 - 3i = (6+12i) - 3i",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "6 - 3i is not a valid operation",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "12i - 3i can be combined",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "12 - 3 = 9",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "12i - 3i = 9i",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "6 + 12i - 3i = 6 + 9i",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "(1+2i)6-3i = 6+9i",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 6+9i",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "What is the simplified numerical value of $\\frac{a+11b}{a-b}$ if $\\frac{4a+3b}{a-2b}=5$?",
+            "original-output": "Let the given equation be\n$$\\frac{4a+3b}{a-2b} = 5$$\nMultiplying both sides by $a-2b$, we have\n$$4a+3b = 5(a-2b)$$\n$$4a+3b = 5a-10b$$\n$$3b+10b = 5a-4a$$\n$$13b = a$$\nNow we want to find the value of $\\frac{a+11b}{a-b}$.\nSince $a=13b$, we can substitute this into the expression:\n$$\\frac{a+11b}{a-b} = \\frac{13b+11b}{13b-b} = \\frac{24b}{12b}$$\nSince $b \\neq 0$, we can divide both the numerator and denominator by $12b$:\n$$\\frac{24b}{12b} = \\frac{24}{12} = 2$$\nThus, the simplified numerical value of $\\frac{a+11b}{a-b}$ is 2.\n\nFinal Answer: The final answer is $\\boxed{2}$",
+            "claims": [
+                {
+                    "subclaim": "Multiplying both sides of the equation by $a-2b$ yields $4a+3b = 5(a-2b)$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Expanding the right side gives $4a+3b = 5a-10b$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Rearranging terms, we get $13b = a$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Simplifying the numerator yields $24b$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Simplifying the denominator yields $12b$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Simplify $(2-2i)(5+5i)$, where $i^2 = -1.$",
+            "original-output": "To simplify $(2-2i)(5+5i)$, we use the distributive property (also known as FOIL):\n\\begin{align*} (2-2i)(5+5i) &= 2(5) + 2(5i) - 2i(5) - 2i(5i) \\\\ &= 10 + 10i - 10i - 10i^2 \\end{align*}\nSince $i^2 = -1$, we have\n$$ 10 + 10i - 10i - 10i^2 = 10 + 10i - 10i - 10(-1) = 10 + 10i - 10i + 10 = 10 + 10 = 20. $$\nThus, $(2-2i)(5+5i) = 20$.\n\nFinal Answer: The final answer is $\\boxed{20}$",
+            "claims": [
+                {
+                    "subclaim": "The distributive property (FOIL) can be used to expand the product of two complex numbers.",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$2(5) = 10$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$2(5i) = 10i$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$-2i(5) = -10i$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$-2i(5i) = -10i^2$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(2-2i)(5+5i) = 10 + 10i - 10i - 10i^2$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$i^2 = -1$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$-10i^2 = -10(-1) = 10$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$10 + 10i - 10i + 10 = 20$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$(2-2i)(5+5i) = 20$",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 20.",
+                    "gpt-score": 1.0,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Factor the following expression: $7x^2-63$.",
+            "original-output": "To factor the expression $7x^2 - 63$, we first look for a common factor in both terms. In this case, both terms are divisible by 7. We can factor out 7 from both terms:\n$$7x^2 - 63 = 7(x^2 - 9)$$\nNow, we notice that the expression inside the parentheses, $x^2 - 9$, is a difference of squares. We can factor it as $(x-3)(x+3)$.\nTherefore, the factored expression is:\n$$7(x^2 - 9) = 7(x-3)(x+3)$$\n\nFinal Answer: The final answer is $\\boxed{7(x-3)(x+3)}$",
+            "claims": [
+                {
+                    "subclaim": "The expression is $7x^2 - 63$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Both terms, $7x^2$ and $-63$, are divisible by 7.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$7x^2 - 63$ can be factored as $7(x^2 - 9)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$x^2 - 9$ is a difference of squares.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$x^2 - 9$ can be factored as $(x-3)(x+3)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$7(x^2 - 9)$ can be rewritten as $7(x-3)(x+3)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The factored expression of $7x^2 - 63$ is $7(x-3)(x+3)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is $7(x-3)(x+3)$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Let $f(y) = y^4 -3y^3 +y - 3$ and $g(y) = y^3 + 7y^2 -2$. Find $f(y) + g(y)$.  Write your answer as a polynomial with terms of decreasing degree.",
+            "original-output": "Let $f(y) = y^4 -3y^3 +y - 3$ and $g(y) = y^3 + 7y^2 -2$. We want to find $f(y) + g(y)$.\nWe have\n\\begin{align*} f(y) + g(y) &= (y^4 -3y^3 +y - 3) + (y^3 + 7y^2 -2) \\\\ &= y^4 -3y^3 + y^3 + 7y^2 + y - 3 - 2 \\\\ &= y^4 + (-3+1)y^3 + 7y^2 + y + (-3-2) \\\\ &= y^4 -2y^3 + 7y^2 + y - 5\\end{aligned}\nThus, $f(y) + g(y) = y^4 - 2y^3 + 7y^2 + y - 5$.\n\nFinal Answer: The final answer is $\\boxed{y^4 - 2y^3 + 7y^2 + y - 5}$",
+            "claims": [
+                {
+                    "subclaim": "f(y) = y^4 -3y^3 +y - 3",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "g(y) = y^3 + 7y^2 -2",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "f(y) + g(y) = (y^4 -3y^3 +y - 3) + (y^3 + 7y^2 -2)",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "-3y^3 + y^3 = -2y^3",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The y terms combine to give y",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The constant terms combine to give -5",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "f(y) + g(y) = y^4 -2y^3 + 7y^2 + y - 5",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is y^4 - 2y^3 + 7y^2 + y - 5",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        }
+    ]
+}

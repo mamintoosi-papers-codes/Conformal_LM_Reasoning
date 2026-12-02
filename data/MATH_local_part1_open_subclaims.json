@@ -1,0 +1,878 @@
+{
+    "data": [
+        {
+            "prompt": "What is the 100th term of the arithmetic sequence 6, 10, 14, 18, ...?",
+            "original-output": "Let the arithmetic sequence be denoted by $a_1, a_2, a_3, a_4, \\dots$.\nWe are given the first four terms of the sequence: $a_1 = 6$, $a_2 = 10$, $a_3 = 14$, $a_4 = 18$.\nThe common difference $d$ is the difference between consecutive terms.\n$d = a_2 - a_1 = 10 - 6 = 4$\n$d = a_3 - a_2 = 14 - 10 = 4$\n$d = a_4 - a_3 = 18 - 14 = 4$\nSo the common difference is $d = 4$.\nThe formula for the $n$th term of an arithmetic sequence is given by $a_n = a_1 + (n-1)d$.\nWe want to find the 100th term, so we want to find $a_{100}$.\nUsing the formula, we have\n$a_{100} = a_1 + (100-1)d = a_1 + 99d$.\nWe know $a_1 = 6$ and $d = 4$, so\n$a_{100} = 6 + 99(4) = 6 + 396 = 402$.\n\nThus, the 100th term of the arithmetic sequence is 402.\n\nFinal Answer: The final answer is $\\boxed{402}$",
+            "claims": [
+                {
+                    "subclaim": "The first term of the arithmetic sequence is 6.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The second term of the arithmetic sequence is 10.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The third term of the arithmetic sequence is 14.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The fourth term of the arithmetic sequence is 18.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The common difference is calculated as the difference between consecutive terms.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The common difference is 4.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The formula for the nth term of an arithmetic sequence is a_n = a_1 + (n-1)d.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "We want to find the 100th term (a_100).",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "a_100 = a_1 + (100-1)d",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "a_100 = 6 + 99 * 4",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "a_100 = 402",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The 100th term of the arithmetic sequence is 402.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "For what values of $x$ is it true that $x^2 - 5x - 4 \\le 10$? Express your answer in interval notation.",
+            "original-output": "We want to find the values of $x$ such that $x^2 - 5x - 4 \\le 10$.\nFirst, we rewrite the inequality as $x^2 - 5x - 4 - 10 \\le 0$, which simplifies to $x^2 - 5x - 14 \\le 0$.\nWe factor the quadratic expression $x^2 - 5x - 14$ as $(x-7)(x+2)$.\nThus, we have $(x-7)(x+2) \\le 0$.\nWe want to find the values of $x$ for which the product $(x-7)(x+2)$ is non-positive.\nThe roots of the quadratic are $x=7$ and $x=-2$.\nWe consider the intervals $(-\\infty, -2)$, $(-2, 7)$, and $(7, \\infty)$.\n\\begin{itemize}\n    \\item If $x < -2$, then $x-7 < 0$ and $x+2 < 0$, so $(x-7)(x+2) > 0$.\n    \\item If $-2 < x < 7$, then $x-7 < 0$ and $x+2 > 0$, so $(x-7)(x+2) < 0$.\n    \\item If $x > 7$, then $x-7 > 0$ and $x+2 > 0$, so $(x-7)(x+2) > 0$.\n\\end{itemize}\nWe want $(x-7)(x+2) \\le 0$, so we include the roots $x=-2$ and $x=7$.\nThus, the solution is $-2 \\le x \\le 7$.\nIn interval notation, the solution is $[-2, 7]$.\n\nFinal Answer: The final answer is $\\boxed{[-2,7]}$",
+            "claims": [
+                {
+                    "subclaim": "The inequality $x^2 - 5x - 4 \\le 10$ can be rewritten as $x^2 - 5x - 14 \\le 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The quadratic expression $x^2 - 5x - 14$ factors as $(x-7)(x+2)$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The roots of the quadratic equation $(x-7)(x+2) = 0$ are $x=7$ and $x=-2$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $x < -2$, then $(x-7)(x+2) > 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $-2 < x < 7$, then $(x-7)(x+2) < 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If $x > 7$, then $(x-7)(x+2) > 0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The inequality $(x-7)(x+2) \\le 0$ is satisfied when $-2 \\le x \\le 7$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The solution to the inequality $x^2 - 5x - 4 \\le 10$ is the interval $[-2, 7]$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Mr. Madoff invests 1000 dollars in a fund that compounds annually at a constant interest rate.  After three years, his investment has grown to 1225 dollars.  What is the annual interest rate, as a percentage?  (Round your answer to the nearest integer.)",
+            "original-output": "Let $P$ be the initial investment, $r$ be the annual interest rate, and $n$ be the number of years. The formula for compound interest is\n$$A = P(1+r)^n$$\nwhere $A$ is the amount after $n$ years.\nIn this problem, we are given that $P = 1000$, $n = 3$, and $A = 1225$. We want to find the annual interest rate $r$.\nWe have\n$$1225 = 1000(1+r)^3$$\nDividing both sides by 1000, we get\n$$\\frac{1225}{1000} = (1+r)^3$$\n$$1.225 = (1+r)^3$$\nTaking the cube root of both sides, we get\n$$\\sqrt[3]{1.225} = 1+r$$\n$$1.07025 \\approx 1+r$$\nSubtracting 1 from both sides, we get\n$$r \\approx 1.07025 - 1$$\n$$r \\approx 0.07025$$\nTo express the interest rate as a percentage, we multiply by 100:\n$$r \\approx 0.07025 \\times 100 = 7.025\\%$$\nRounding to the nearest integer, we get $7\\%$.\n\nNow we write out the argument and find the final answer.\nLet $P$ be the initial investment, $r$ be the annual interest rate, and $n$ be the number of years. The formula for compound interest is\n$$A = P(1+r)^n$$\nwhere $A$ is the amount after $n$ years.\nIn this problem, we are given that $P = 1000$, $n = 3$, and $A = 1225$. We want to find the annual interest rate $r$.\nWe have\n$$1225 = 1000(1+r)^3$$\nDividing both sides by 1000, we get\n$$\\frac{1225}{1000} = (1+r)^3$$\n$$1.225 = (1+r)^3$$\nTaking the cube root of both sides, we get\n$$\\sqrt[3]{1.225} = 1+r$$\n$$1.07025 \\approx 1+r$$\nSubtracting 1 from both sides, we get\n$$r \\approx 1.07025 - 1$$\n$$r \\approx 0.07025$$\nTo express the interest rate as a percentage, we multiply by 100:\n$$r \\approx 0.07025 \\times 100 = 7.025\\%$$\nRounding to the nearest integer, we get $7\\%$.\n\nFinal Answer: The final answer is $\\boxed{7}$",
+            "claims": [
+                {
+                    "subclaim": "The formula for compound interest is A = P(1+r)^n.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The initial investment P is 1000.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The number of years n is 3.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The amount A after n years is 1225.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The equation 1225 = 1000(1+r)^3 is correctly set up.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Dividing both sides by 1000 results in 1.225 = (1+r)^3.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Taking the cube root of 1.225 gives approximately 1.07025.",
+                    "gpt-score": 0.9,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The equation 1.07025 = 1 + r is correct.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Solving for r gives r \u2248 0.07025.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Converting to a percentage, r \u2248 7.025%.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Rounding 7.025% to the nearest integer gives 7%.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 7.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Four distinct integers $a$, $b$, $c$ and $d$ have the property that when added in pairs, the sums 10, 18, 19, 20, 21, and 29 are obtained. What are the four integers in increasing order? (place a comma and then a space between each integer)",
+            "original-output": "Let the four distinct integers be $a, b, c, d$. We are given that the sums of the pairs are 10, 18, 19, 20, 21, and 29.\nThe sums of the pairs are:\n$a+b, a+c, a+d, b+c, b+d, c+d$.\nThe sum of these six sums is\n$(a+b) + (a+c) + (a+d) + (b+c) + (b+d) + (c+d) = 3(a+b+c+d)$.\nThe sum of the given sums is $10+18+19+20+21+29 = 117$.\nTherefore, $3(a+b+c+d) = 117$, so $a+b+c+d = \\frac{117}{3} = 39$.\nLet $a < b < c < d$.\nWe have the following equations:\n$a+b = x_1$\n$a+c = x_2$\n$a+d = x_3$\n$b+c = x_4$\n$b+d = x_5$\n$c+d = x_6$\nwhere $\\{x_1, x_2, x_3, x_4, x_5, x_6\\} = \\{10, 18, 19, 20, 21, 29\\}$.\nWe know that $a+b+c+d = 39$.\nWe can express $a, b, c, d$ in terms of the sums.\n$a+b+c+d = 39$\n$a+b = 10$\n$c+d = 29$\nThen $10 + 29 + c+d = 39$, which is not possible.\nLet $a+b = 10$ and $c+d = 29$. Then $a+b+c+d = 10+29 = 39$.\nLet $a+c = 18$ and $b+d = 21$. Then $a+b+c+d = 18+21 = 39$.\nLet $a+d = 19$ and $b+c = 20$. Then $a+b+c+d = 19+20 = 39$.\nWe have the following system of equations:\n$a+b = 10$\n$a+c = 18$\n$a+d = 19$\n$b+c = 20$\n$b+d = 21$\n$c+d = 29$\nFrom $a+b=10$ and $b+c=20$, we have $c-a = 10$.\nFrom $a+c=18$, we have $c = 18-a$.\nSubstituting into $c-a=10$, we get $18-a-a = 10$, so $18-2a = 10$, $2a = 8$, $a=4$.\nThen $b = 10-a = 10-4 = 6$.\n$c = 18-a = 18-4 = 14$.\n$d = 29-c = 29-14 = 15$.\nWe check the sums:\n$a+b = 4+6 = 10$\n$a+c = 4+14 = 18$\n$a+d = 4+15 = 19$\n$b+c = 6+14 = 20$\n$b+d = 6+15 = 21$\n$c+d = 14+15 = 29$\nThe integers are 4, 6, 14, 15.\n\nFinal Answer: The final answer is $\\boxed{4, 6, 14, 15}$",
+            "claims": [
+                {
+                    "subclaim": "The sum of the six pairwise sums is 3 times the sum of the four integers.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The sum of the given pairwise sums is 117.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Therefore, the sum of the four integers a, b, c, and d is 39.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The six pairwise sums are a+b, a+c, a+d, b+c, b+d, and c+d.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If a+b=10 and c+d=29, then a+b+c+d=39.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If a+c=18 and b+d=21, then a+b+c+d=39.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "If a+d=19 and b+c=20, then a+b+c+d=39.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "From a+b=10 and b+c=20, we can derive c-a=10.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Using a+c=18 and c-a=10, we can solve for a and find a=4.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Given a=4, we can find b=6, c=14, and d=15.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The integers 4, 6, 14, and 15 satisfy all the given pairwise sum conditions.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The four distinct integers are 4, 6, 14, and 15.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "What is the smallest value of $x$ such that $|5x - 1| = |3x + 2|$? Express your answer as a common fraction.",
+            "original-output": "We are given the equation $|5x - 1| = |3x + 2|$.\nWe have two cases to consider.\n\nCase 1: $5x - 1 = 3x + 2$.\nSubtracting $3x$ from both sides gives $2x - 1 = 2$.\nAdding 1 to both sides gives $2x = 3$.\nDividing by 2 gives $x = \\frac{3}{2}$.\n\nCase 2: $5x - 1 = -(3x + 2)$.\nThen $5x - 1 = -3x - 2$.\nAdding $3x$ to both sides gives $8x - 1 = -2$.\nAdding 1 to both sides gives $8x = -1$.\nDividing by 8 gives $x = -\\frac{1}{8}$.\n\nWe want the smallest value of $x$ that satisfies the equation. Comparing the two values we found, $\\frac{3}{2}$ and $-\\frac{1}{8}$, we see that $-\\frac{1}{8}$ is smaller.\nTherefore, the smallest value of $x$ such that $|5x - 1| = |3x + 2|$ is $-\\frac{1}{8}$.\n\nWe can check our answers:\nIf $x = \\frac{3}{2}$, then $|5x - 1| = |5(\\frac{3}{2}) - 1| = |\\frac{15}{2} - \\frac{2}{2}| = |\\frac{13}{2}| = \\frac{13}{2}$.\nAlso, $|3x + 2| = |3(\\frac{3}{2}) + 2| = |\\frac{9}{2} + \\frac{4}{2}| = |\\frac{13}{2}| = \\frac{13}{2}$.\nSo $x = \\frac{3}{2}$ is a solution.\n\nIf $x = -\\frac{1}{8}$, then $|5x - 1| = |5(-\\frac{1}{8}) - 1| = |-\\frac{5}{8} - \\frac{8}{8}| = |-\\frac{13}{8}| = \\frac{13}{8}$.\nAlso, $|3x + 2| = |3(-\\frac{1}{8}) + 2| = |-\\frac{3}{8} + \\frac{16}{8}| = |\\frac{13}{8}| = \\frac{13}{8}$.\nSo $x = -\\frac{1}{8}$ is a solution.\n\nSince $-\\frac{1}{8} < \\frac{3}{2}$, the smallest value of $x$ is $-\\frac{1}{8}$.\n\nFinal Answer: The final answer is $\\boxed{-\\frac{1}{8}}$",
+            "claims": [
+                {
+                    "subclaim": "The equation is $|5x - 1| = |3x + 2|$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Case 1 considers $5x - 1 = 3x + 2$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Case 2 considers $5x - 1 = -(3x + 2)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0
+                ]
+            ]
+        }
+    ]
+}

@@ -1,0 +1,906 @@
+{
+    "data": [
+        {
+            "prompt": "If $m$ is a real number and $2x^2+mx+8$ has two distinct real roots, then what are the possible values of $m$?  Express your answer in interval notation.",
+            "original-output": "Let the quadratic equation be $2x^2+mx+8=0$. For the quadratic equation to have two distinct real roots, the discriminant must be greater than 0. The discriminant is given by $D = b^2 - 4ac$, where $a=2$, $b=m$, and $c=8$.\nThus, we have $D = m^2 - 4(2)(8) = m^2 - 64$.\nFor two distinct real roots, we must have $D > 0$, so $m^2 - 64 > 0$.\nThis inequality can be written as $m^2 > 64$.\nTaking the square root of both sides, we have $|m| > \\sqrt{64}$, which means $|m| > 8$.\nThis inequality is satisfied if $m > 8$ or $m < -8$.\nIn interval notation, the possible values of $m$ are $(-\\infty, -8) \\cup (8, \\infty)$.\n\nFinal Answer: The final answer is $\\boxed{(-\\infty, -8) \\cup (8, \\infty)}$",
+            "claims": [
+                {
+                    "subclaim": "The quadratic equation is $2x^2+mx+8=0$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "A quadratic equation has two distinct real roots if its discriminant is greater than 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The discriminant of a quadratic equation $ax^2+bx+c=0$ is $D = b^2 - 4ac$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "In the given equation, $a=2$, $b=m$, and $c=8$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The discriminant of the given equation is $D = m^2 - 4(2)(8)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The discriminant simplifies to $D = m^2 - 64$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "For two distinct real roots, $m^2 - 64 > 0$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The inequality $m^2 - 64 > 0$ is equivalent to $m^2 > 64$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Taking the square root of both sides of $m^2 > 64$ gives $|m| > 8$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "$|m| > 8$ is satisfied if $m > 8$ or $m < -8$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The solution to the inequality is $m \\in (-\\infty, -8) \\cup (8, \\infty)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is $(-\\infty, -8) \\cup (8, \\infty)$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "The point $(a, b)$ lies on the line with the equation $3x + 2y = 12.$ When $a = 4$, what is the value of $b$?",
+            "original-output": "Let the equation of the line be $3x + 2y = 12$.\nThe point $(a, b)$ lies on the line, so we have $3a + 2b = 12$.\nWe are given that $a = 4$. Substituting this value into the equation, we have\n$3(4) + 2b = 12$\n$12 + 2b = 12$\n$2b = 12 - 12$\n$2b = 0$\n$b = \\frac{0}{2}$\n$b = 0$\nThus, when $a = 4$, the value of $b$ is 0.\n\nFinal Answer: The final answer is $\\boxed{0}$",
+            "claims": [
+                {
+                    "subclaim": "The equation of the line is 3x + 2y = 12.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The point (a, b) lies on the line 3x + 2y = 12, so 3a + 2b = 12.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The value of a is 4.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Substituting a = 4 into 3a + 2b = 12 gives 3(4) + 2b = 12.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "3(4) equals 12.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The equation 12 + 2b = 12 is correct.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Subtracting 12 from both sides of 12 + 2b = 12 results in 2b = 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Dividing both sides of 2b = 0 by 2 results in b = 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "When a = 4, b = 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The final answer is 0.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Find the sum of all values of $x$ such that $|x-1| = 7$.",
+            "original-output": "We are given the equation $|x-1| = 7$.\nThis equation is equivalent to two equations:\n$x-1 = 7$ or $x-1 = -7$.\nFor the first equation, $x-1 = 7$, we add 1 to both sides to get $x = 7+1 = 8$.\nFor the second equation, $x-1 = -7$, we add 1 to both sides to get $x = -7+1 = -6$.\nThe two values of $x$ that satisfy the equation are $x=8$ and $x=-6$.\nThe sum of these values is $8 + (-6) = 8-6 = 2$.\n\nFinal Answer: The final answer is $\\boxed{2}$",
+            "claims": [
+                {
+                    "subclaim": "|x-1| = 7",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The equation |x-1| = 7 is equivalent to x-1 = 7 or x-1 = -7",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Solving x-1 = 7 gives x = 8",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Adding 1 to both sides of x-1 = 7 results in x = 8",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Solving x-1 = -7 gives x = -6",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Adding 1 to both sides of x-1 = -7 results in x = -6",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "x = 8 is a solution to the original equation",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "x = -6 is a solution to the original equation",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The solutions to |x-1| = 7 are x = 8 and x = -6",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "8 + (-6) = 2",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "8 - 6 = 2",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The sum of the solutions is 2",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "A bookstore is deciding what price it should charge for a certain book. After research, the store finds that if the book's price is $p$ dollars (where $p \\le 32$), then the number of books sold per month is $128-4p$. What price should the store charge to maximize its revenue?",
+            "original-output": "Let $p$ be the price of the book in dollars, where $p \\le 32$.\nThe number of books sold per month is $128-4p$.\nThe revenue $R$ is the product of the price per book and the number of books sold.\nSo, $R(p) = p(128-4p) = 128p - 4p^2$.\nTo maximize the revenue, we need to find the critical points of $R(p)$ by taking the derivative with respect to $p$ and setting it to zero.\n$R'(p) = \\frac{d}{dp}(128p - 4p^2) = 128 - 8p$.\nSetting $R'(p) = 0$, we have $128 - 8p = 0$, which gives $8p = 128$, so $p = \\frac{128}{8} = 16$.\nSince $p \\le 32$, the value $p=16$ is within the allowed range.\nTo verify that this is a maximum, we can take the second derivative of $R(p)$:\n$R''(p) = \\frac{d^2}{dp^2}(128p - 4p^2) = \\frac{d}{dp}(128 - 8p) = -8$.\nSince $R''(p) = -8 < 0$, the function $R(p)$ is concave down, and $p=16$ is a maximum.\nThe revenue at $p=16$ is $R(16) = 16(128 - 4(16)) = 16(128 - 64) = 16(64) = 1024$.\nWe also need to check the endpoints of the interval $p \\le 32$.\nIf $p=0$, then $R(0) = 0(128-4(0)) = 0$.\nIf $p=32$, then $R(32) = 32(128-4(32)) = 32(128-128) = 32(0) = 0$.\nSince $R(16) = 1024 > 0$, the maximum revenue occurs at $p=16$.\n\nFinal Answer: The final answer is $\\boxed{16}$",
+            "claims": [
+                {
+                    "subclaim": "The price of the book is represented by $p$, where $p \\le 32$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The number of books sold per month is $128-4p$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Revenue $R$ is calculated as the product of price and quantity sold.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The revenue function is $R(p) = 128p - 4p^2$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The first derivative of $R(p)$ is $R'(p) = 128 - 8p$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Setting $R'(p) = 0$ yields $p = 16$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The value $p=16$ is within the constraint $p \\le 32$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The second derivative of $R(p)$ is $R''(p) = -8$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "Since $R''(p) < 0$, the function $R(p)$ has a maximum at $p=16$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The revenue at $p=16$ is $R(16) = 1024$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The revenue at $p=0$ is $R(0) = 0$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                },
+                {
+                    "subclaim": "The revenue at $p=32$ is $R(32) = 0$.",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "prompt": "Solve for $w$ and express as a common fraction: $\\frac{1\\frac16}w=\\frac{42}3$.",
+            "original-output": "We are given the equation $\\frac{1\\frac16}w=\\frac{42}3$.\nFirst, we convert the mixed number $1\\frac16$ to an improper fraction:\n$$1\\frac16 = 1 + \\frac16 = \\frac66 + \\frac16 = \\frac76$$\nSo the equation becomes $\\frac{\\frac76}w = \\frac{42}3$.\nWe can rewrite the left side as $\\frac76 \\div w = \\frac{42}3$.\nTo solve for $w$, we can multiply both sides by $w$:\n$$\\frac76 = \\frac{42}3 w$$\nNow, we can multiply both sides by $\\frac3{42}$ to isolate $w$:\n$$w = \\frac76 \\cdot \\frac3{42} = \\frac{7 \\cdot 3}{6 \\cdot 42} = \\frac{21}{252}$$\nWe can simplify the fraction by dividing both the numerator and denominator by their greatest common divisor.\nSince $252 = 12 \\cdot 21$, we can divide both the numerator and denominator by 21:\n$$w = \\frac{21 \\div 21}{252 \\div 21} = \\frac1{12}$$\nThus, $w = \\frac1{12}$.\n\nWe can check our answer by substituting $w = \\frac1{12}$ into the original equation:\n$$\\frac{1\\frac16}{\\frac1{12}} = \\frac{\\frac76}{\\frac1{12}} = \\frac76 \\div \\frac1{12} = \\frac76 \\cdot \\frac{12}1 = \\frac{7 \\cdot 12}{6 \\cdot 1} = \\frac{84}6 = 14$$\nAlso, $\\frac{42}3 = 14$.\nSince both sides are equal, our answer is correct.\n\nFinal Answer: The final answer is $\\boxed{\\frac{1}{12}}$",
+            "claims": [
+                {
+                    "subclaim": "$1\\frac16$ can be converted to the improper fraction $\\frac76$",
+                    "gpt-score": 1,
+                    "manual_annotation": "0"
+                }
+            ],
+            "dep_graph": [
+                [
+                    0
+                ]
+            ]
+        }
+    ]
+}
